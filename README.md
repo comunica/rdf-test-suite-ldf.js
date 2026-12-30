@@ -78,6 +78,13 @@ A list of extra options, inherited from [rdf-test-suite.js](https://github.com/r
 
 I created and published some test-suites for the 4 engines of [comunica](https://github.com/comunica/comunica) which can be found [here](https://comunica.github.io/manifest-ldf-tests/).
 
+## Contributing
+
+AI-assisted contributions are welcome, but they must be motivated by the need of a real human.
+Contributions from AI bots that scan issue trackers and make PRs just to increase their contribution count are not allowed.
+That is because it's easier for us maintainers to generate a PR with AI and review it,
+than it is to review an AI-generated PR by someone else.
+
 ## License
 
 This software is written by [Manu De Buck](https://github.com/ManuDeBuck) and based on software written by [Ruben Taelman](https://github.com/rubensworks). This code is released under the [MIT license](https://github.com/comunica/rdf-test-suite-ldf.js/blob/master/LICENSE).
