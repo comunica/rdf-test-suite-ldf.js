@@ -70,6 +70,17 @@ $ rdf-test-suite-ldf myengine.js https://comunica.github.io/manifest-ldf-tests/s
 
 Defaults to `10`.
 
+### Verbose logging
+
+Info-level progress messages are disabled by default. Add `--verbose` to show
+them while the manifest is loading and tests are running:
+
+```bash
+$ rdf-test-suite-ldf myengine.js https://comunica.github.io/manifest-ldf-tests/sparql/sparql-manifest.ttl --verbose
+```
+
+This is separate from `-v`, which sets the delay before stopping mock servers.
+
 ### Extra options
 
 A list of extra options, inherited from [rdf-test-suite.js](https://github.com/rubensworks/rdf-test-suite.js) can be found [here](https://github.com/rubensworks/rdf-test-suite.js/blob/master/README.md#test-filtering).

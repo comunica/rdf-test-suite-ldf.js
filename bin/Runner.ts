@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 import {existsSync, mkdirSync, writeFileSync} from "fs";
-import minimist from 'minimist';
 import {StreamWriter} from "n3";
 import * as Path from "path";
 import {ITestResult, Util} from "rdf-test-suite";
+import { parseRunnerArgs } from "../lib/RunnerArgs";
 import { LdfTestSuiteRunner, ILdfTestSuiteConfig } from "../lib/LdfTestSuiteRunner";
-import { logger } from "../lib/factory/Logger";
+import { logger, setInfoLoggingEnabled } from "../lib/factory/Logger";
 
-const args = minimist(process.argv.slice(2));
+const args = parseRunnerArgs(process.argv.slice(2));
+setInfoLoggingEnabled(args.verbose);
 
 if (args._.length < 2) {
   console.error(`${Util.withColor(`rdf-test-suite-ldf executes test suites for engine-testing. 
@@ -33,6 +34,7 @@ ${Util.withColor('Options:', Util.COLOR_YELLOW)}
   -m      URL to local path mapping (e.g. 'https://w3c.github.io/json-ld-api/~/path/to/folder/')
   -r      The port number on which the mocking servers will start spawning (10000 by default)
   -v      Time (ms) to wait before stopping the server after each completed test
+  --verbose  enable info-level logging (disabled by default)
 `);
   process.exit(1);
 }
